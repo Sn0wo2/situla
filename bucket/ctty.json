@@ -1,0 +1,31 @@
+{
+    "version": "1.4.0",
+    "description": "Lightweight all-in-one connection manager",
+    "homepage": "https://github.com/zsuroy/ctty",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/zsuroy/ctty/releases/download/v1.4.0/ctty_Windows_x86_64.zip",
+            "hash": "dfec9d48e51912ba5ef1d0a7759de754736847bbf5bc747562500d67b7e35e52"
+        },
+        "32bit": {
+            "url": "https://github.com/zsuroy/ctty/releases/download/v1.4.0/ctty_Windows_i386.zip",
+            "hash": "fd236117d95ed8ee22bfdb4d2ba0e179cc6e573edca24c068661688475d0d69d"
+        }
+    },
+    "bin": "ctty.exe",
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/zsuroy/ctty/releases/download/v$version/ctty_Windows_x86_64.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/zsuroy/ctty/releases/download/v$version/ctty_Windows_i386.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}
